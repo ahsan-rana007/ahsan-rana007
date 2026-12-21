@@ -102,17 +102,6 @@ I'm a software engineer working across three professional areas: **Game Developm
 
 ---
 
-## ✅ What This Profile Contains
-
-- [x] Professional GitHub profile README (you're reading it)
-- [ ] 3–5 polished flagship projects
-- [ ] A consistent coding-practice repository
-- [ ] Documented Unity projects
-- [ ] At least one complete data engineering pipeline
-- [ ] Well-written project documentation for every repository
-
----
-
 ## 🧰 Tech Stack
 
 **Game Dev:** Unity · Unreal Engine · C++ · C# · Node.js
