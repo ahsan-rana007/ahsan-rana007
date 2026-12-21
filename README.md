@@ -1,81 +1,129 @@
-<div align="center">
+<h1 align="center">Hi, I'm Muhammad Ahsan Tariq 👋</h1>
 
-# Hi, I'm Ahsan 👋
+<p align="center">
+  <b>Software Engineer · Unity & Unreal Developer · Exploring Data Engineering, AI & Business Analytics</b><br>
+  📍 Paris, France
+</p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=36BCF7&center=true&vCenter=true&width=640&lines=Software+Engineer+%C2%B7+Game+Developer;Data+Engineering+%C2%B7+Business+Analytics;Unity+%C2%B7+C%23+%C2%B7+Python+%C2%B7+PostgreSQL)](https://github.com/ahsan-rana007)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rana-ahsan-tariq/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahsanrocks95@gmail.com)
-
-</div>
-
----
-
-## 🧑‍💻 About me
-
-I'm a **software engineer and game developer** with a BSc in Computer Science, now based in **Paris** and studying for a **Master's (M2) in Business Management**.
-
-I started out building games and applications with Unity and C#, and I've worked on backends with Laravel and cross-platform apps with Flutter. Today I'm moving into **data engineering and business analytics**: turning raw data into something people can use to make decisions.
-
-## 🔭 Right now
-
-- 🛠️ Building **data pipelines** with Python, PostgreSQL and Docker
-- 🎮 Designing a **multiplayer backend** for online turn-based games
-- 🎓 Studying **business strategy, analytics and business intelligence**
-- 🔎 Looking for a **data engineering internship**
-
-## 🚀 Featured work
-
-| Project | What it does |
-|---|---|
-| [**Weather ETL Pipeline**](https://github.com/ahsan-rana007/weather-pipeline) | Pulls hourly weather for Pakistani cities from Open-Meteo, cleans it with pandas and upserts it into PostgreSQL (safe to re-run), with a Streamlit dashboard |
-| **Multiplayer Game Backend** *(in progress)* | Connects Unity clients to a custom Node.js / TypeScript server: WebSockets, rooms and matchmaking, JWT authentication, MongoDB persistence and reconnection handling |
-
-## 💼 Experience
-
-- **Unity Developer / Software Developer**, Saremco Tech *(Jun 2024 – Aug 2025)*: interactive applications in Unity and C#, Laravel backends, Flutter and FlutterFlow apps
-- **Unity Developer Intern**, Sabasoft *(Jan 2024 – Apr 2024)*: game mechanics, scripting, debugging and testing
-
-## 🎓 Education
-
-- **Master's (M2), Business Management**, Paris *(in progress)*
-- **BSc Computer Science**, Virtual University of Pakistan *(2024)*
-
-## 🛠️ Toolbox
-
-**Games**
-
-![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square)
-![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-0E1128?style=flat-square&logo=unrealengine&logoColor=white)
-
-**Backend and apps**
-
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-
-**Data and tools**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-025E8C?style=flat-square)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white)
+<p align="center">
+  <a href="https://www.linkedin.com/in/rana-ahsan-tariq/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://github.com/ahsan-rana007?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-181717?logo=github&logoColor=white" alt="Repositories"></a>
+  <a href="https://github.com/ahsan-rana007/Portfolio"><img src="https://img.shields.io/badge/Portfolio-View-1f6feb?logo=html5&logoColor=white" alt="Portfolio"></a>
+</p>
 
 ---
 
-<div align="center">
+## 👨‍💻 About Me
 
-**Working on data, games or backend systems? Let's talk.**
+I'm a software engineer working across three professional areas: **Game Development**, **Data Engineering**, and **Programming & Analytics**. This profile is organized around them, so you can jump straight to the area you care about.
 
-[✉️ Get in touch](mailto:ahsanrocks95@gmail.com)
+| # | Professional Area | Focus |
+|---|-------------------|-------|
+| 1 | [🎮 Game Development](#-1-game-development) | Unity, Unreal Engine, C++, C#, gameplay mechanics, multiplayer games, Node.js backends |
+| 2 | [🛠️ Data Engineering](#️-2-data-engineering) | Python, SQL, PostgreSQL, Spark, ETL pipelines, cloud projects |
+| 3 | [📊 Programming & Analytics](#-3-programming--analytics) | Coding practice, algorithms, data structures, business analytics, design patterns, architecture design |
 
-</div>
+---
+
+## 🎮 1. Game Development
+
+> Unity · Unreal Engine · C++ · C# · Gameplay Mechanics · Multiplayer Games · Node.js Backends
+
+![Unity](https://img.shields.io/badge/Unity-000000?logo=unity&logoColor=white)
+![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-0E1128?logo=unrealengine&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?logo=csharp&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+
+**Skills**
+- 🕹️ Gameplay mechanics in Unity (C#) and Unreal Engine (C++)
+- 🌐 Multiplayer game architecture
+- ⚙️ Node.js backends for game services
+
+**Projects**
+- 🚧 *Documented Unity project: coming soon*
+- 🚧 *Multiplayer game with Node.js backend: coming soon*
+
+---
+
+## 🛠️ 2. Data Engineering
+
+> Python · SQL · PostgreSQL · Spark · ETL Pipelines · Cloud Projects
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?logo=databricks&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?logo=apachespark&logoColor=white)
+
+**Skills**
+- 🔄 ETL pipelines with Python and SQL
+- 🗄️ Relational modelling and querying in PostgreSQL
+- ⚡ Large-scale data processing with Spark
+- ☁️ Cloud-based data projects
+
+**Projects**
+- 🌦️ [**weather-pipeline**](https://github.com/ahsan-rana007/weather-pipeline): Python data pipeline for weather data
+- 🚧 *Complete end-to-end data engineering pipeline (Spark + PostgreSQL + cloud): coming soon*
+
+---
+
+## 📊 3. Programming & Analytics
+
+> Coding Practice · Algorithms · Data Structures · Business Analytics · Design Patterns · Architecture Design
+
+![C#](https://img.shields.io/badge/C%23-239120?logo=csharp&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?logo=databricks&logoColor=white)
+
+**Skills**
+- 🧩 Algorithms and data structures through consistent coding practice
+- 🏗️ Design patterns and software architecture design
+- 💼 Business analytics: turning data into decisions
+
+**Projects**
+- 🧱 [**CSharp-OOP**](https://github.com/ahsan-rana007/CSharp-OOP): C# object-oriented programming concepts and exercises
+- 🌐 [**Portfolio**](https://github.com/ahsan-rana007/Portfolio): personal portfolio website
+- 🚧 *Coding-practice repository: coming soon*
+- 🚧 *Business analytics case study: coming soon*
+
+---
+
+## ⭐ Flagship Projects
+
+*3–5 polished projects, each with full documentation. Currently in progress:*
+
+| Project | Area | Status |
+|---------|------|--------|
+| [weather-pipeline](https://github.com/ahsan-rana007/weather-pipeline) | 🛠️ Data Engineering | Live |
+| [CSharp-OOP](https://github.com/ahsan-rana007/CSharp-OOP) | 📊 Programming & Analytics | Live |
+| Unity gameplay project | 🎮 Game Development | 🚧 Coming soon |
+| End-to-end data pipeline | 🛠️ Data Engineering | 🚧 Coming soon |
+| Multiplayer game | 🎮 Game Development | 🚧 Coming soon |
+
+---
+
+## ✅ What This Profile Contains
+
+- [x] Professional GitHub profile README (you're reading it)
+- [ ] 3–5 polished flagship projects
+- [ ] A consistent coding-practice repository
+- [ ] Documented Unity projects
+- [ ] At least one complete data engineering pipeline
+- [ ] Well-written project documentation for every repository
+
+---
+
+## 🧰 Tech Stack
+
+**Game Dev:** Unity · Unreal Engine · C++ · C# · Node.js
+**Data Engineering:** Python · SQL · PostgreSQL · Apache Spark · ETL · Cloud
+**Programming & Analytics:** Algorithms · Data Structures · Design Patterns · Architecture Design · Business Analytics
+
+---
+
+## 🤝 Let's Connect
+
+- 💼 LinkedIn: [rana-ahsan-tariq](https://www.linkedin.com/in/rana-ahsan-tariq/)
+- 🌐 Portfolio: [github.com/ahsan-rana007/Portfolio](https://github.com/ahsan-rana007/Portfolio)
+
+<p align="center"><i>Thanks for stopping by! ⭐ Feel free to explore my repositories.</i></p>
