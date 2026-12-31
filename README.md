@@ -88,6 +88,13 @@ I'm a software engineer working across three professional areas: **Game Developm
 
 ---
 
+## 🎤 Talks & Presentations
+
+- **Confirmed speaker — Voxel51 AI, ML and Computer Vision Meetup** (online, Zoom, 22 April 2027, 18:00–20:00 Paris time): *“When Attention Doesn't Help: Graph Re-scoring for Crowded-Scene Detection”*
+- Talk proposals submitted to PyCon DE 2027 (awaiting decision): *“Teach One Site, Protect Another? Detecting AI Attackers Across Websites”* and *“When Attention Doesn't Help: Graph Re-scoring for Crowded-Scene Detection”*
+
+---
+
 ## ⭐ Flagship Projects
 
 *3–5 polished projects, each with full documentation. Currently in progress:*
